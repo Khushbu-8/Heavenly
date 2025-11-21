@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="bg-[#D9D9D9]">
+    <!-- ---------------------- TOP BAR ---------------------- -->
+    <div
+      class="w-full text-white text-sm py-2"
+      style="background-color: var(--bg-black)"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center px-4 space-y-2 md:space-y-0"
+      >
+        <div class="flex flex-col md:flex-row gap-6 items-center">
+          <!-- Left text -->
+          <div class="flex items-center space-x-2">
+            <img
+              src="/images/Icon.png"
+              class="h-6 w-6 object-contain"
+              alt="Icon"
+            />
+            <span style="color: var(--text-white)">
+              Sale Ends <strong>15 Nov midnight</strong>
+            </span>
+          </div>
+
+          <!-- Right text -->
+          <div class="flex items-center space-x-2">
+            <img
+              src="/images/Icon.png"
+              class="h-6 w-6 object-contain"
+              alt="Icon"
+            />
+            <span style="color: var(--text-white)">
+              Spend <strong>£499+</strong> and get <strong>10% off</strong> •
+              use code <strong>NOV10</strong>
+            </span>
+          </div>
+        </div>
+
+        <!-- Currency -->
+        <div class="text-sm" style="color: var(--text-white)">EUR (£) ▼</div>
+      </div>
+    </div>
+
+    <!-- ---------------------- MAIN NAV BAR ---------------------- -->
+    <header class="w-full border-b border-[var(--border-black)]">
+      <div
+        class="max-w-7xl mx-auto flex justify-between items-center py-4 px-4"
+      >
+        <div class="flex items-center space-x-2">
+          <img
+            src="/images/logo.png"
+            class="h-12 w-auto object-contain"
+            alt="Heavenly Beds Logo"
+          />
+        </div>
+
+        <nav class="hidden lg:flex space-x-8 text-[18px]">
+          <a href="#" class="text-[var(--bg-brown)] font-semibold">Home</a>
+          <a
+            href="#"
+            class="text-[var(--text-black)] hover:text-[var(--text-brown)]"
+            >Beds</a
+          >
+          <a
+            href="#"
+            class="text-[var(--text-black)] hover:text-[var(--text-brown)]"
+            >Wallpanels</a
+          >
+          <a
+            href="#"
+            class="text-[var(--text-black)] hover:text-[var(--text-brown)]"
+            >Beddings</a
+          >
+          <a
+            href="#"
+            class="text-[var(--text-black)] hover:text-[var(--text-brown)]"
+            >Mattresses</a
+          >
+          <a
+            href="#"
+            class="text-[var(--text-black)] hover:text-[var(--text-brown)]"
+            >Sofas</a
+          >
+        </nav>
+
+        <div class="hidden lg:flex items-center space-x-6">
+          <div class="flex space-x-4 text-gray-700">
+            <img src="/images/search 01.png" class="h-6 w-6" />
+            <img src="/images/search 2.png" class="h-6 w-6" />
+            <img src="/images/shopping bag.png" class="h-6 w-6" />
+          </div>
+
+          <button
+            class="flex items-center bg-[var(--bg-brown)] text-white px-1 ps-5 py-1.5 rounded-full"
+          >
+            Contact Us
+            <span
+              class="ml-3 bg-white text-black rounded-full flex items-center justify-center w-8 h-8"
+            >
+              <img
+                src="/images/Vector 190.png"
+                class="h-3 w-3 object-contain"
+              />
+            </span>
+          </button>
+        </div>
+
+        <button
+          id="menu-btn"
+          class="lg:hidden flex items-center bg-[var(--bg-pitch)]"
+        >
+          <img src="/images/more-icon.png" class="h-9 w-9" alt="Menu" />
+        </button>
+      </div>
+    </header>
+
+    <main>
+
+      <!----------------- New & Trending Products ------------------ -->
+
+      <section class="max-w-7xl mx-auto px-4 py-12">
+        <!-- Heading + View All -->
+        <div class="flex justify-between items-center mb-8">
+          <h2 class="text-4xl font-extrabold" style="color: var(--text-black)">
+            New & Trending Products
+          </h2>
+
+          <button
+            class="flex items-center text-white ps-5 px-1 py-1.5 rounded-full"
+            style="background-color: var(--brown)"
+          >
+            View All
+
+            <span
+              class="ml-3 rounded-full flex items-center justify-center w-8 h-8"
+              style="background-color: var(--white); color: var(--black)"
+            >
+              <img
+                src="/images/Vector 190.png"
+                class="h-3 w-3 object-contain"
+              />
+            </span>
+          </button>
+        </div>
+
+        <!-- Products Grid -->
+        <div
+          class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+        >
+          <!-- CARD 1 -->
+          <div
+            class="rounded-2xl shadow-md overflow-hidden"
+            style="background-color: var(--white)"
+          >
+            <img
+              src="/images/bad-1.png"
+              class="w-full h-56 object-cover rounded-xl"
+            />
+
+            <div class="p-4">
+              <p
+                class="text-[18px] font-medium leading-tight"
+                style="color: var(--text-black)"
+              >
+                Harper Velvet Divan Bed with Storage
+              </p>
+
+              <div class="flex items-center mt-2 justify-between">
+                <!-- Price -->
+                <div class="flex items-center space-x-2">
+                  <span
+                    class="font-bold text-[18px]"
+                    style="color: var(--text-brown)"
+                  >
+                    £269.99
+                  </span>
+
+                  <span class="line-through text-[15px]" style="color: gray">
+                    £399.99
+                  </span>
+                </div>
+
+                <!-- More Colors Button -->
+                <button
+                  class="mt-3 flex items-center text-sm font-semibold px-2 py-1.5 rounded-full"
+                  style="border: 1px solid var(--pitch); color: var(--brown)"
+                >
+                  <img src="/images/more-icon.png" class="w-4 h-4 mr-1" />
+                  More colors
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div
+            class="rounded-2xl shadow-md overflow-hidden"
+            style="background-color: var(--white)"
+          >
+            <img
+              src="/images/bad-2.png"
+              class="w-full h-56 object-cover rounded-xl"
+            />
+
+            <div class="p-4">
+              <p
+                class="text-[18px] font-medium leading-tight"
+                style="color: var(--text-black)"
+              >
+                Harper Velvet Divan Bed with Storage
+              </p>
+
+              <div class="flex items-center mt-2 justify-between">
+                <div class="flex items-center space-x-2">
+                  <span
+                    class="font-bold text-[18px]"
+                    style="color: var(--text-brown)"
+                    >£269.99</span
+                  >
+                  <span class="line-through text-[15px]" style="color: gray"
+                    >£399.99</span
+                  >
+                </div>
+
+                <button
+                  class="mt-3 flex items-center text-sm font-semibold px-2 py-1.5 rounded-full"
+                  style="border: 1px solid var(--pitch); color: var(--brown)"
+                >
+                  <img src="/images/more-icon.png" class="w-4 h-4 mr-1" />
+                  More colors
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div
+            class="rounded-2xl shadow-md overflow-hidden"
+            style="background-color: var(--white)"
+          >
+            <img
+              src="/images/bad-3.png"
+              class="w-full h-56 object-cover rounded-xl"
+            />
+            <div class="p-4">
+              <p
+                class="text-[18px] font-medium leading-tight"
+                style="color: var(--text-black)"
+              >
+                Harper Velvet Divan Bed with Storage
+              </p>
+              <div class="flex items-center mt-2 justify-between">
+                <div class="flex items-center space-x-2">
+                  <span
+                    class="font-bold text-[18px]"
+                    style="color: var(--text-brown)"
+                    >£269.99</span
+                  >
+                  <span class="line-through text-[15px]" style="color: gray"
+                    >£399.99</span
+                  >
+                </div>
+
+                <button
+                  class="mt-3 flex items-center text-sm font-semibold px-2 py-1.5 rounded-full"
+                  style="border: 1px solid var(--pitch); color: var(--brown)"
+                >
+                  <img src="/images/more-icon.png" class="w-4 h-4 mr-1" />
+                  More colors
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 4 -->
+          <div
+            class="rounded-2xl shadow-md overflow-hidden"
+            style="background-color: var(--white)"
+          >
+            <img
+              src="/images/bad-4.png"
+              class="w-full h-56 object-cover rounded-xl"
+            />
+            <div class="p-4">
+              <p
+                class="text-[18px] font-medium leading-tight"
+                style="color: var(--text-black)"
+              >
+                Harper Velvet Divan Bed with Storage
+              </p>
+
+              <div class="flex items-center mt-2 justify-between">
+                <div class="flex items-center space-x-2">
+                  <span
+                    class="font-bold text-[18px]"
+                    style="color: var(--text-brown)"
+                    >£269.99</span
+                  >
+                  <span class="line-through text-[15px]" style="color: gray"
+                    >£399.99</span
+                  >
+                </div>
+
+                <button
+                  class="mt-3 flex items-center text-sm font-semibold px-2 py-1.5 rounded-full"
+                  style="border: 1px solid var(--pitch); color: var(--brown)"
+                >
+                  <img src="/images/more-icon.png" class="w-4 h-4 mr-1" />
+                  More colors
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 5 -->
+          <div
+            class="rounded-2xl shadow-md overflow-hidden"
+            style="background-color: var(--white)"
+          >
+            <img
+              src="/images/bad-5.png"
+              class="w-full h-56 object-cover rounded-xl"
+            />
+
+            <div class="p-4">
+              <p
+                class="text-[18px] font-medium leading-tight"
+                style="color: var(--text-black)"
+              >
+                Harper Velvet Divan Bed with Storage
+              </p>
+
+              <div class="flex items-center mt-2 justify-between">
+                <!-- Price -->
+                <div class="flex items-center space-x-2">
+                  <span
+                    class="font-bold text-[18px]"
+                    style="color: var(--text-brown)"
+                  >
+                    £269.99
+                  </span>
+
+                  <span class="line-through text-[15px]" style="color: gray">
+                    £399.99
+                  </span>
+                </div>
+
+                <!-- More Colors Button -->
+                <button
+                  class="mt-3 flex items-center text-sm font-semibold px-2 py-1.5 rounded-full"
+                  style="border: 1px solid var(--pitch); color: var(--brown)"
+                >
+                  <img src="/images/more-icon.png" class="w-4 h-4 mr-1" />
+                  More colors
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 6 -->
+          <div
+            class="rounded-2xl shadow-md overflow-hidden"
+            style="background-color: var(--white)"
+          >
+            <img
+              src="/images/bad-6.png"
+              class="w-full h-56 object-cover rounded-xl"
+            />
+
+            <div class="p-4">
+              <p
+                class="text-[18px] font-medium leading-tight"
+                style="color: var(--text-black)"
+              >
+                Harper Velvet Divan Bed with Storage
+              </p>
+
+              <div class="flex items-center mt-2 justify-between">
+                <div class="flex items-center space-x-2">
+                  <span
+                    class="font-bold text-[18px]"
+                    style="color: var(--text-brown)"
+                    >£269.99</span
+                  >
+                  <span class="line-through text-[15px]" style="color: gray"
+                    >£399.99</span
+                  >
+                </div>
+
+                <button
+                  class="mt-3 flex items-center text-sm font-semibold px-2 py-1.5 rounded-full"
+                  style="border: 1px solid var(--pitch); color: var(--brown)"
+                >
+                  <img src="/images/more-icon.png" class="w-4 h-4 mr-1" />
+                  More colors
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 7 -->
+          <div
+            class="rounded-2xl shadow-md overflow-hidden"
+            style="background-color: var(--white)"
+          >
+            <img
+              src="/images/bad-7.png"
+              class="w-full h-56 object-cover rounded-xl"
+            />
+            <div class="p-4">
+              <p
+                class="text-[18px] font-medium leading-tight"
+                style="color: var(--text-black)"
+              >
+                Harper Velvet Divan Bed with Storage
+              </p>
+              <div class="flex items-center mt-2 justify-between">
+                <div class="flex items-center space-x-2">
+                  <span
+                    class="font-bold text-[18px]"
+                    style="color: var(--text-brown)"
+                    >£269.99</span
+                  >
+                  <span class="line-through text-[15px]" style="color: gray"
+                    >£399.99</span
+                  >
+                </div>
+
+                <button
+                  class="mt-3 flex items-center text-sm font-semibold px-2 py-1.5 rounded-full"
+                  style="border: 1px solid var(--pitch); color: var(--brown)"
+                >
+                  <img src="/images/more-icon.png" class="w-4 h-4 mr-1" />
+                  More colors
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 8 -->
+          <div
+            class="rounded-2xl shadow-md overflow-hidden"
+            style="background-color: var(--white)"
+          >
+            <img
+              src="/images/bad-8.png"
+              class="w-full h-56 object-cover rounded-xl"
+            />
+            <div class="p-4">
+              <p
+                class="text-[18px] font-medium leading-tight"
+                style="color: var(--text-black)"
+              >
+                Harper Velvet Divan Bed with Storage
+              </p>
+
+              <div class="flex items-center mt-2 justify-between">
+                <div class="flex items-center space-x-2">
+                  <span
+                    class="font-bold text-[18px]"
+                    style="color: var(--text-brown)"
+                    >£269.99</span
+                  >
+                  <span class="line-through text-[15px]" style="color: gray"
+                    >£399.99</span
+                  >
+                </div>
+
+                <button
+                  class="mt-3 flex items-center text-sm font-semibold px-2 py-1.5 rounded-full"
+                  style="border: 1px solid var(--pitch); color: var(--brown)"
+                >
+                  <img src="/images/more-icon.png" class="w-4 h-4 mr-1" />
+                  More colors
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="w-full bg-[var(--black)] py-12 sm:py-16">
+        <div
+          class="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 text-center text-[var(--white)]"
+        >
+          <!-- Delivery Timescales -->
+          <div class="flex flex-col items-center space-y-4">
+            <img
+              src="/images/open box 01.png"
+              class="w-12 h-12 object-contain"
+              alt="Delivery"
+            />
+            <h3
+              class="text-lg sm:text-xl font-semibold text-[var(--pitch-100)]"
+            >
+              Delivery Timescales
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-[var(--pitch)]">
+              Standard: 7–10 Working Days<br />
+              Express: 3–5 Working Days
+            </p>
+          </div>
+
+          <!-- Our Guarantee -->
+          <div class="flex flex-col items-center space-y-4">
+            <img
+              src="/images/return.png"
+              class="w-12 h-12 object-contain"
+              alt="Guarantee"
+            />
+            <h3
+              class="text-lg sm:text-xl font-semibold text-[var(--pitch-100)]"
+            >
+              Our Guarantee
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-[var(--pitch)]">
+              Lorem ipsum dolor sit amet, consectetur<br />
+              adipiscing elit.
+            </p>
+          </div>
+
+          <!-- Full Tracking -->
+          <div class="flex flex-col items-center space-y-4">
+            <img
+              src="/images/time-24.png"
+              class="w-12 h-12 object-contain"
+              alt="Tracking"
+            />
+            <h3
+              class="text-lg sm:text-xl font-semibold text-[var(--pitch-100)]"
+            >
+              Full Tracking
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-[var(--pitch)]">
+              Lorem ipsum dolor sit amet, consectetur<br />
+              adipiscing elit.
+            </p>
+          </div>
+
+          <!-- Easy Finance Available -->
+          <div class="flex flex-col items-center space-y-4">
+            <img
+              src="/images/master card.png"
+              class="w-12 h-12 object-contain"
+              alt="Finance"
+            />
+            <h3
+              class="text-lg sm:text-xl font-semibold text-[var(--pitch-100)]"
+            >
+              Easy Finance Available
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-[var(--pitch)]">
+              Lorem ipsum dolor sit amet, consectetur<br />
+              adipiscing elit.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ---------------------- JAVASCRIPT TOGGLE ---------------------- -->
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

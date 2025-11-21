@@ -1,0 +1,58 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Kanit:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+      --heading-font: 'Playfair Display', serif;
+  --subheading-font: 'Cormorant Garamond', serif;
+  --body-font: 'Kanit', sans-serif;
+    /* Brand Colors */
+    --brown: #72383D;
+    --black: #322D29;
+    --white-100: #D9D9D9;
+    --white: #FFFFFF;
+
+    /* Pitch Colors */
+    --pitch: #AC9C8D;
+    --pitch-100: #D1C7BD;
+
+    /* Text Colors */
+    --text-brown: #72383D;
+    --text-black: #322D29;
+    --text-white: #D9D9D9;
+
+    /* Background Colors */
+    --bg-brown: #72383D;
+    --bg-black: #322D29;
+    --bg-white: #D9D9D9;
+    --bg-pitch: #AC9C8D;
+    --bg-pitch-100: #D1C7BD;
+
+    /* Border Colors */
+    --border-brown: #72383D;
+    --border-black: #322D29;
+    --border-white: #D9D9D9;
+    --border-pitch: #AC9C8D;
+    --border-pitch-100: #D1C7BD;
+}
+h1, h2, .title {
+  font-family: var(--heading-font);
+}
+
+h3, h4 {
+  font-family: var(--subheading-font);
+}
+
+body, p, button {
+  font-family: var(--heading-font);
+}
+.text-brown { color: var(--text-brown)!important; }
+.text-black { color: var(--text-black); }
+.bg-brown { background-color: var(--bg-brown); }
+.bg-pitch { background-color: var(--bg-pitch); }
+.border-pitch { border-color: var(--border-pitch); }
